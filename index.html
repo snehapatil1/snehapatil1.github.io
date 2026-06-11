@@ -482,6 +482,11 @@
       gap: 16px;
     }
 
+    .award-card > div:not(.award-icon) {
+      flex: 1;
+      min-width: 0;
+    }
+
     .award-icon {
       width: 48px;
       height: 48px;
@@ -501,14 +506,17 @@
 
     .award-header {
       display: flex;
-      justify-content: space-between;
       align-items: flex-start;
+      gap: 16px;
       margin-bottom: 8px;
+      width: 100%;
     }
 
     .award-title {
       font-size: 1.125rem;
       font-weight: 700;
+      flex: 1;
+      min-width: 0;
     }
 
     .award-year {
@@ -518,6 +526,8 @@
       background: hsla(215, 100%, 50%, 0.1);
       padding: 4px 8px;
       border-radius: 9999px;
+      flex-shrink: 0;
+      margin-left: auto;
     }
 
     .award-org {
@@ -529,6 +539,18 @@
     .award-description {
       font-size: 0.875rem;
       color: var(--muted-foreground);
+    }
+
+    .speaker-grid {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: 1fr;
+    }
+
+    .speaker-place {
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+      margin-bottom: 8px;
     }
 
     /* Certifications Section */
@@ -1008,6 +1030,7 @@
           <a href="#awards" class="nav-link">Awards</a>
           <a href="#certifications" class="nav-link">Certifications</a>
           <a href="#projects" class="nav-link">Projects</a>
+          <a href="#speaker" class="nav-link">Speaker</a>
           <!-- <a href="#blog" class="nav-link">Blog</a> -->
           <a href="#contact" class="nav-link">Contact</a>
         </div>
@@ -1189,8 +1212,20 @@
           <div class="education-content">
             <h3 class="education-degree">Master of Science in Computer Science</h3>
             <p class="education-institution">University of Colorado Boulder</p>
-            <span class="education-duration">Jan 2025 - Present</span>
+            <span class="education-duration">Jan 2025 - May 2027</span>
             <p class="text-muted">Specializing in Artificial Intelligence and Machine Learning.</p>
+          </div>
+        </div>
+        <div class="education-card glass-card hover-lift animate-fade-up">
+          <div class="education-image-container">
+            <img src="images/Image2.png" alt="CU Boulder Campus" class="education-image">
+            <span class="gpa-badge">GPA: -.-/-.-</span>
+          </div>
+          <div class="education-content">
+            <h3 class="education-degree">Master of Science in Business Analytics</h3>
+            <p class="education-institution">University of Colorado Boulder</p>
+            <span class="education-duration">July 2026 - May 2027</span>
+            <p class="text-muted">Specializing in Healthcare Analytics and Artificial Intelligence for Business.</p>
           </div>
         </div>
         <div class="education-card glass-card hover-lift animate-fade-up" style="animation-delay: 0.2s;">
@@ -1427,6 +1462,102 @@
               <span class="tech-tag">Hadoop</span>
               <span class="tech-tag">SURF</span>
             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Speaker Section -->
+  <section id="speaker" class="bg-subtle">
+    <div class="container">
+      <div class="text-center animate-fade-up">
+        <h2 class="section-title">Speaker</h2>
+        <p class="section-subtitle">Talks on software engineering, product development, and open-source</p>
+      </div>
+      <div class="speaker-grid">
+        <div class="award-card card-gradient shadow-soft hover-lift animate-fade-up">
+          <div class="award-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+          </div>
+          <div>
+            <div class="award-header">
+              <h3 class="award-title">PG DATA 2026</h3>
+              <span class="award-year">June 2026</span>
+            </div>
+            <p class="award-org">Think Like Postgres: Smart SQL Tips</p>
+            <p class="speaker-place">Chicago, Illinois, United States</p>
+            <p class="award-description">In this talk, I discussed practical strategies for writing high-performance SQL in PostgreSQL, covering query planning, indexing, joins, CTEs, window functions, advanced aggregations, and Postgres-specific features to build efficient, scalable, and maintainable database solutions.</p>
+          </div>
+        </div>
+        <div class="award-card card-gradient shadow-soft hover-lift animate-fade-up">
+          <div class="award-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+          </div>
+          <div>
+            <div class="award-header">
+              <h3 class="award-title">Orlando Code Camp 2026</h3>
+              <span class="award-year">April 2026</span>
+            </div>
+            <p class="award-org">Quantum Threats Today: Preparing for the Post-Quantum Apocalypse</p>
+            <p class="speaker-place">Sanford, Florida, United States</p>
+            <p class="award-description">In this talk, I explored the cybersecurity risks posed by quantum computing, explained how quantum algorithms such as Shor’s algorithm threaten modern encryption, and demonstrated practical approaches for assessing vulnerabilities and preparing security systems for a post-quantum future.</p>
+          </div>
+        </div>
+        <div class="award-card card-gradient shadow-soft hover-lift animate-fade-up">
+          <div class="award-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+          </div>
+          <div>
+            <div class="award-header">
+              <h3 class="award-title">BSides Colorado Springs 2025</h3>
+              <span class="award-year">October 2025</span>
+            </div>
+            <p class="award-org">Quantum Threats Today: Preparing for the Post-Quantum Apocalypse</p>
+            <p class="speaker-place">Colorado Springs, Colorado, United States</p>
+            <p class="award-description">In this talk, I explored the cybersecurity risks posed by quantum computing, explained how quantum algorithms such as Shor’s algorithm threaten modern encryption, and demonstrated practical approaches for assessing vulnerabilities and preparing security systems for a post-quantum future.</p>
+          </div>
+        </div>
+        <div class="award-card card-gradient shadow-soft hover-lift animate-fade-up">
+          <div class="award-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+          </div>
+          <div>
+            <div class="award-header">
+              <h3 class="award-title">PowHer Talk</h3>
+              <span class="award-year">March 2022</span>
+            </div>
+            <p class="award-org">PowHer Talks - Sneha Patil</p>
+            <p class="speaker-place">Pune, Maharashtra, India</p>
+            <p class="award-description">In this talk, I spoke about my journey as a software engineer and how I became a leader in a unicorn startup in the tech industry.</p>
+          </div>
+        </div>
+        <div class="award-card card-gradient shadow-soft hover-lift animate-fade-up">
+          <div class="award-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+          </div>
+          <div>
+            <div class="award-header">
+              <h3 class="award-title">Guest Speaker at GCE Karad</h3>
+              <span class="award-year">April 2021</span>
+            </div>
+            <p class="award-org">ERPNext</p>
+            <p class="speaker-place">Karad, Maharashtra, India</p>
+            <p class="award-description">In this talk, I discussed the open-source ERP system ERPNext and how it can be used to manage businesses effectively.</p>
+          </div>
+        </div>
+        <div class="award-card card-gradient shadow-soft hover-lift animate-fade-up">
+          <div class="award-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+          </div>
+          <div>
+            <div class="award-header">
+              <h3 class="award-title">International ERPNext Conference 2019</h3>
+              <span class="award-year">November 2019</span>
+            </div>
+            <p class="award-org">Reporting for Scale</p>
+            <p class="speaker-place">Mumbai, Maharashtra, India</p>
+            <p class="award-description">In this talk, I discussed how we built an open-source reporting system for 50K+ e-commerce item-categories that processed the model daily.</p>
           </div>
         </div>
       </div>
